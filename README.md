@@ -76,9 +76,17 @@ Further testing of gameplay dialogue, subtitles, and mission-related text is sti
 
 ## 📷 Screenshots | صور من المشروع
 
-Screenshots of the localized interface and testing results will be added here.
+### Main Menu & Settings
+![Screenshot 1](assets/screenshots/Screenshot%202026-12-22%20184911.png)
+![Screenshot 2](assets/screenshots/Screenshot%202026-12-22%20184932.png)
 
-سيتم إضافة صور ولقطات من تجربة التعريب داخل اللعبة.
+### In-Game Interface
+![Screenshot 3](assets/screenshots/Screenshot%202026-12-22%20184950.png)
+![Screenshot 4](assets/screenshots/Screenshot%202026-12-22%20185017.png)
+
+### Egyptian Arabic Subtitles
+![Screenshot 5](assets/screenshots/Screenshot%202026-12-22%20185037.png)
+
 
 ## ⚖️ Disclaimer | إخلاء المسؤولية
 
